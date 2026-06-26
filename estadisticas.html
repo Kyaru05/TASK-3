@@ -1,0 +1,105 @@
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estadísticas | Mundo Eventos</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="Assent/style.css">
+</head>
+<body class="bg-light">
+
+    <header>
+        <h1 class="display-4 text-uppercase fw-bold text-center py-4 bg-white shadow-sm" style="color: #8e94f2;">Estadísticas</h1>
+    </header>
+
+    <nav class="navbar navbar-expand-lg sticky-top bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">✨ Mundo Eventos</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="proximos.html">Próximos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pasado.html">Pasados</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-bold" href="estadisticas.html">Estadísticas</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        
+        <section class="card border-0 shadow-sm rounded-4 p-4 mb-5 bg-white">
+            <h5 class="fw-bold mb-3 text-secondary text-uppercase" style="letter-spacing: 0.5px;">Estadísticas de Eventos</h5>
+            <div class="table-responsive">
+                <table class="table align-middle text-center table-bordered table-style-classroom">
+                    <thead>
+                        <tr>
+                            <th>Evento con mayor porcentaje de asistencia</th>
+                            <th>Evento con menor porcentaje de asistencia</th>
+                            <th>Evento con mayor capacidad</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabla-generales">
+                        <tr><td colspan="3" class="text-muted">Calculando datos...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="card border-0 shadow-sm rounded-4 p-4 mb-5 bg-white">
+            <h5 class="fw-bold mb-3 text-secondary text-uppercase" style="letter-spacing: 0.5px;">Estadísticas de Eventos Próximos por Categoría</h5>
+            <div class="table-responsive">
+                <table class="table align-middle text-center table-bordered table-style-classroom">
+                    <thead>
+                        <tr>
+                            <th>Categorías</th>
+                            <th>Ingresos</th>
+                            <th>Porcentaje de asistencia</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabla-proximos-categoria">
+                        </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="card border-0 shadow-sm rounded-4 p-4 bg-white">
+            <h5 class="fw-bold mb-3 text-secondary text-uppercase" style="letter-spacing: 0.5px;">Estadísticas de Eventos Pasados por Categoría</h5>
+            <div class="table-responsive">
+                <table class="table align-middle text-center table-bordered table-style-classroom">
+                    <thead>
+                        <tr>
+                            <th>Categorías</th>
+                            <th>Ingresos</th>
+                            <th>Porcentaje de asistencia</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabla-pasados-categoria">
+                        </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="text-center py-4 bg-white border-top mt-5">
+        <p class="small mb-1">© 2026 Mundo Eventos.</p>
+        <p class="small fw-bold">Desarrollado por Kyara Nemor, Luciana Rodriguez y Milagros bustos.</p>
+    </footer>
+
+    <script src="js/datos.js"></script>
+    <script src="js/estadisticas.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

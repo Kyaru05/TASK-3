@@ -1,0 +1,110 @@
+
+:root {
+    --glass-bg: rgba(255, 255, 255, 0.8);
+    --primary-soft: #8e94f2;    /* Lavanda */
+    --secondary-soft: #bbd0ff;  /* Azul pastel */
+    --accent-color: #ff85a1;    /* Rosa suave para detalles */
+    --text-dark: #444;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+    color: var(--text-dark);
+}
+
+/* --- Header con Efecto Parallax --- */
+header {
+    background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), 
+                url('https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?auto=format&fit=crop&w=1350&q=80') no-repeat center center;
+    background-size: cover;
+    height: 40vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header h1 {
+    font-weight: 700;
+    letter-spacing: 5px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+/* --- Navbar Estilo Minimalista --- */
+.navbar {
+    background: var(--glass-bg) !important;
+    backdrop-filter: blur(10px); /* Efecto de vidrio esmerilado */
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.navbar-brand {
+    color: var(--primary-soft) !important;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: var(--text-dark) !important;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--primary-soft) !important;
+    transform: translateY(-2px);
+}
+
+/* --- Cards Estilo "Floating" --- */
+.card {
+    border: none;
+    border-radius: 20px;
+    background: #ffffff;
+    transition: all 0.4s ease;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 15px 30px rgba(142, 148, 242, 0.2);
+}
+
+.card-img-top {
+    border-radius: 20px 20px 0 0;
+    height: 200px;
+    object-fit: cover;
+}
+
+.btn-detalle {
+    background: linear-gradient(45deg, var(--primary-soft), var(--secondary-soft));
+    border: none;
+    color: white;
+    border-radius: 25px;
+    padding: 8px 25px;
+    transition: 0.3s;
+}
+
+.btn-detalle:hover {
+    filter: brightness(1.1);
+    box-shadow: 0 4px 15px rgba(142, 148, 242, 0.4);
+}
+
+/* --- Footer --- */
+footer {
+    background: #ffffff;
+    border-top: 1px solid rgba(0,0,0,0.05);
+    color: #888;
+}
+
+/* --- Inputs y Radios --- */
+.form-check-input:checked {
+    background-color: var(--primary-soft);
+    border-color: var(--primary-soft);
+}
+
+.input-group .form-control {
+    border-radius: 25px 0 0 25px;
+    border: 1px solid #eee;
+}
+
+.input-group .btn {
+    border-radius: 0 25px 25px 0;
+}
